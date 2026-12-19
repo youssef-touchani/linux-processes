@@ -1,0 +1,121 @@
+[P0] démarre le comptage
+[P1] reçoit 1 → +1
+[P2] reçoit 2 → +1
+[P3] reçoit 3 → +1
+[P4] reçoit 4 → +1
+[P0] Nombre total = 5
+
+
+[P0] envoie message initial = 10
+
+[P1 | PID=402] reçoit 10
+[P2 | PID=403] reçoit 10
+[P3 | PID=404] reçoit 10
+[P4 | PID=405] reçoit 10
+[P0] reçoit 10 → décrémente
+[P1 | PID=402] reçoit 9
+[P2 | PID=403] reçoit 9
+[P3 | PID=404] reçoit 9
+[P4 | PID=405] reçoit 9
+[P0] reçoit 9 → décrémente
+[P1 | PID=402] reçoit 8
+[P2 | PID=403] reçoit 8
+[P3 | PID=404] reçoit 8
+[P4 | PID=405] reçoit 8
+[P0] reçoit 8 → décrémente
+[P1 | PID=402] reçoit 7
+[P2 | PID=403] reçoit 7
+[P3 | PID=404] reçoit 7
+[P4 | PID=405] reçoit 7
+[P0] reçoit 7 → décrémente
+[P1 | PID=402] reçoit 6
+[P2 | PID=403] reçoit 6
+[P3 | PID=404] reçoit 6
+[P4 | PID=405] reçoit 6
+[P0] reçoit 6 → décrémente
+[P1 | PID=402] reçoit 5
+[P2 | PID=403] reçoit 5
+[P3 | PID=404] reçoit 5
+[P4 | PID=405] reçoit 5
+[P0] reçoit 5 → décrémente
+[P1 | PID=402] reçoit 4
+[P2 | PID=403] reçoit 4
+[P3 | PID=404] reçoit 4
+[P4 | PID=405] reçoit 4
+[P0] reçoit 4 → décrémente
+[P1 | PID=402] reçoit 3
+[P2 | PID=403] reçoit 3
+[P3 | PID=404] reçoit 3
+[P4 | PID=405] reçoit 3
+[P0] reçoit 3 → décrémente
+[P1 | PID=402] reçoit 2
+[P2 | PID=403] reçoit 2
+[P3 | PID=404] reçoit 2
+[P4 | PID=405] reçoit 2
+[P0] reçoit 2 → décrémente
+[P1 | PID=402] reçoit 1
+[P2 | PID=403] reçoit 1
+[P3 | PID=404] reçoit 1
+[P4 | PID=405] reçoit 1
+[P0] reçoit 1 → décrémente
+[P1 | PID=402] reçoit 0
+[P2 | PID=403] reçoit 0
+[P3 | PID=404] reçoit 0
+[P4 | PID=405] reçoit 0
+[P0] reçoit 0 → décrémente
+
+[P0] démarre somme avec 401
+[P1] ajoute son PID 402
+[P2] ajoute son PID 403
+[P3] ajoute son PID 404
+[P4] ajoute son PID 405
+[P0] Somme finale = 2015
+
+
+[P1] participe à l'élection (PID=402)
+
+[P2] participe à l'élection (PID=403)
+[P2] remplace par 403
+
+[P3] participe à l'élection (PID=404)
+
+[P0] participe à l'élection (PID=401)
+
+[P4] participe à l'élection (PID=405)
+[P3] remplace par 404
+[P1] remplace par 402
+[P4] remplace par 405
+[P0] transmet 405
+[P2] remplace par 403
+[P3] remplace par 404
+[P1] transmet 405
+[P4] remplace par 405
+[P0] transmet 405
+[P2] transmet 405
+[P3] remplace par 404
+[P1] transmet 405
+[P4] remplace par 405
+[P0] transmet 405
+[P2] transmet 405
+[P3] transmet 405
+[P1] transmet 405
+[P4] remplace par 405
+[P0] transmet 405
+[P2] transmet 405
+[P3] transmet 405
+[P1] transmet 405
+
+🎉 [P4] ÉLU avec PID = 405 🎉
+
+[P0] transmet 405
+CHILD 405 exit code 0
+[P3] transmet 405
+[P2] transmet 405
+CHILD 404 killed by signal 13
+[P1] transmet 405
+CHILD 403 killed by signal 13
+[P0] transmet 405
+CHILD 402 killed by signal 13
+CHILD 401 killed by signal 13
+
+✅ Tous les processus sont terminés proprement

@@ -1,0 +1,34 @@
+bash tests/run_tests.sh
+PASS anneau 2: code retour
+PASS anneau 2: comptage
+PASS anneau 2: un seul elu
+PASS anneau 2: les autres le connaissent
+PASS anneau 2: fin propre
+PASS anneau 5: code retour
+PASS anneau 5: comptage
+PASS anneau 5: un seul elu
+PASS anneau 5: les autres le connaissent
+PASS anneau 5: fin propre
+PASS anneau 30: code retour
+PASS anneau 30: comptage
+PASS anneau 30: un seul elu
+PASS anneau 30: les autres le connaissent
+PASS anneau 30: fin propre
+PASS anneau 100: code retour
+PASS anneau 100: comptage
+PASS anneau 100: un seul elu
+PASS anneau 100: les autres le connaissent
+PASS anneau 100: fin propre
+PASS anneau 0 refuse
+PASS anneau 1 refuse
+PASS anneau 101 refuse
+PASS anneau abc refuse
+PASS piscine 2 1 6: tous finis
+PASS piscine 2 1 6: limites respectees
+PASS piscine 5 3 12: tous finis
+PASS piscine 5 3 12: limites respectees
+PASS piscine 1 1 4: tous finis
+PASS piscine 1 1 4: limites respectees
+PASS mauvais ordre: blocage detecte
+PASS ordonnancement
+32 reussis, 0 echoues

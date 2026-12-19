@@ -1,0 +1,12 @@
+[Nageur 0] entre en cabine  paniers pris: 0  cabines prises: 1
+[Nageur 1] entre en cabine  paniers pris: 0  cabines prises: 2
+[Nageur 0] prend un panier  paniers pris: 1  cabines prises: 2
+[Nageur 0] sort de cabine   paniers pris: 1  cabines prises: 1
+[Nageur 2] entre en cabine  paniers pris: 1  cabines prises: 2
+[Nageur 4] bloque : pas de cabine
+[Nageur 5] bloque : pas de cabine
+[Nageur 3] bloque : pas de cabine
+[Nageur 1] bloque : pas de panier
+[Nageur 0] bloque : pas de cabine
+[Nageur 2] bloque : pas de panier
+Nageurs finis: 0/6  max paniers: 1/1  max cabines: 2/2

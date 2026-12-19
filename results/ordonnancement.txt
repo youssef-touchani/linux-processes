@@ -1,0 +1,10 @@
+Cas 1, quantum RR = 2
+FIFO  1111111222234444  rotation 11.50  attente 7.50
+SJF   3222244441111111  rotation 7.75  attente 3.75
+SRTF  3222244441111111  rotation 7.75  attente 3.75
+RR    1122344112244111  rotation 11.25  attente 7.25
+Cas 2, quantum RR = 2
+FIFO  1111111222234444  rotation 8.75  attente 4.75
+SJF   1111111322224444  rotation 8.00  attente 4.00
+SRTF  1122322444411111  rotation 7.00  attente 3.00
+RR    1122113224411441  rotation 9.00  attente 5.00

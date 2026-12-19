@@ -1,0 +1,56 @@
+[Nageur 0] a pris un panier | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 0] entre cabine (déshabillage) | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 1] a pris un panier | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 1] entre cabine (déshabillage) | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 2] a pris un panier | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 2] entre cabine (déshabillage) | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 3] a pris un panier | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 3] entre cabine (déshabillage) | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 4] a pris un panier | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 4] entre cabine (déshabillage) | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 5] a pris un panier | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 5] entre cabine (déshabillage) | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 0] se déshabille | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 1] se déshabille | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 2] se déshabille | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 3] se déshabille | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 4] se déshabille | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 5] se déshabille | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 0] sort cabine | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 0] se baigne | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 2] sort cabine | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 2] se baigne | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 1] sort cabine | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 1] se baigne | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 4] sort cabine | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 4] se baigne | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 3] sort cabine | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 5] sort cabine | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 5] se baigne | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 3] se baigne | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 0] entre cabine (rhabillage) | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 0] se rhabille | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 0] sort cabine | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 0] a rendu le panier | Paniers dispo: 2 | Cabines dispo: 1
+[Nageur 2] entre cabine (rhabillage) | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 2] se rhabille | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 2] sort cabine | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 2] a rendu le panier | Paniers dispo: 2 | Cabines dispo: 1
+[Nageur 1] entre cabine (rhabillage) | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 1] se rhabille | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 1] sort cabine | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 1] a rendu le panier | Paniers dispo: 2 | Cabines dispo: 1
+[Nageur 4] entre cabine (rhabillage) | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 4] se rhabille | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 5] entre cabine (rhabillage) | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 5] se rhabille | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 4] sort cabine | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 4] a rendu le panier | Paniers dispo: 2 | Cabines dispo: 1
+[Nageur 3] entre cabine (rhabillage) | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 3] se rhabille | Paniers dispo: 1 | Cabines dispo: 0
+[Nageur 5] sort cabine | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 5] a rendu le panier | Paniers dispo: 2 | Cabines dispo: 1
+[Nageur 3] sort cabine | Paniers dispo: 1 | Cabines dispo: 1
+[Nageur 3] a rendu le panier | Paniers dispo: 2 | Cabines dispo: 1
+
+Simulation terminée.

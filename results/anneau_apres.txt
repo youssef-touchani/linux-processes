@@ -1,0 +1,19 @@
+[P0] nombre de processus = 5
+[P0] tour termine avec 10
+[P0] tour termine avec 9
+[P0] tour termine avec 8
+[P0] tour termine avec 7
+[P0] tour termine avec 6
+[P0] tour termine avec 5
+[P0] tour termine avec 4
+[P0] tour termine avec 3
+[P0] tour termine avec 2
+[P0] tour termine avec 1
+[P0] tour termine avec 0
+[P0] somme des PID = 3245
+[P4] je suis elu avec le PID 651
+[P0] l'elu est 651
+[P1] l'elu est 651
+[P2] l'elu est 651
+[P3] l'elu est 651
+5/5 processus termines proprement
